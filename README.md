@@ -1,144 +1,65 @@
-Hi, I'm Brannon Okada 👋
-Data Science M.S. Candidate | Data Analytics | AI | Business Intelligence
+# Brannon Okada
 
-I am a Data Science master's candidate focused on transforming complex data into practical insights that support better business decisions.
+**Operations and data analyst. I find where inventory, cash and quality go wrong, and build the tools that explain why.**
 
-My interests sit at the intersection of data science, artificial intelligence, business intelligence, and strategic decision-making. I am building a portfolio that demonstrates not only technical proficiency, but also the ability to connect analytics with real-world business problems.
+I spent more than eight years in audit and inventory control at Subaru of America and Luxottica, tracing discrepancies back to their cause. Today I run Blue Peak Intelligence, where I turn that audit discipline into working software. I hold a Lean Six Sigma Green Belt and am completing an M.S. in Data Science.
 
-👨‍💻 About Me
-🎓 Pursuing a Master's Degree in Data Science
-📊 Focused on Data Analytics, Data Science, AI, and Business Intelligence
-🐍 Developing solutions with Python, SQL, R, and Excel
-📈 Building dashboards and visualizations with Power BI and Tableau
-🤖 Expanding my expertise in Machine Learning and Artificial Intelligence
-🗄️ Experienced with concepts in database management, SQL Server, data governance, and big data
-💼 Interested in using analytics to improve operations, strategy, customer experience, and organizational performance
-🚀 Building a professional portfolio of end-to-end analytics and data science projects
-📚 Committed to continuous learning and translating technical analysis into actionable business recommendations
-🛠️ Technical Skills
-Programming & Analytics
+[LinkedIn](https://www.linkedin.com/in/brannonokada) · [Email](mailto:okadabrannon@gmail.com) · Greater Atlanta, GA
 
-Python SQL R Excel
+---
 
-Data Visualization & Business Intelligence
+## Selected work
 
-Power BI Tableau Data Visualization Dashboard Development
+The first six projects each have a live report you can open in the browser.
+### Audit and root cause
 
-Data Science
+| Project | The question it answers | Demo |
+| --- | --- | --- |
+| [**recon-engine**](https://github.com/okadabrannon/recon-engine) | Why doesn't the count match the system? Compares book and physical inventory, then assigns each variance a likely cause. | [Open report](https://okadabrannon.github.io/recon-engine/) |
+| [**ap-leakfinder**](https://github.com/okadabrannon/ap-leakfinder) | What are we overpaying? Flags duplicate payments, billing above PO price and goods never received. | [Open report](https://okadabrannon.github.io/ap-leakfinder/) |
+| [**faultline**](https://github.com/okadabrannon/faultline) | What is causing the defects, and did the fix hold? Tests quality data by line, shift, supplier and time. | [Open report](https://okadabrannon.github.io/faultline/) |
 
-Pandas NumPy Scikit-learn Statistical Analysis Predictive Analytics Machine Learning
+### Forecasting and decisions
 
-Databases & Data Management
+| Project | The question it answers | Demo |
+| --- | --- | --- |
+| [**peakcast**](https://github.com/okadabrannon/peakcast) | How much should we stock? Picks a forecast model for each SKU, then sets safety stock and reorder points. | [Open report](https://okadabrannon.github.io/peakcast/) |
+| [**cashpilot**](https://github.com/okadabrannon/cashpilot) | Which week could cash run short? Builds a 13-week forecast from a bank export and open invoices. | [Open report](https://okadabrannon.github.io/cashpilot/) |
+| [**retainiq**](https://github.com/okadabrannon/retainiq) | Which customers will an offer actually keep? Estimates the effect of the offer, not just the risk of churn. | [Open report](https://okadabrannon.github.io/retainiq/) |
 
-Microsoft SQL Server Relational Databases Database Design ERD Data Governance Data Warehousing
+<sub>Live reports use synthetic sample data.</sub>
 
-Big Data & Emerging Technologies
+### Business intelligence
 
-Hadoop Hive Pig Artificial Intelligence Generative AI
+- [**Sales and Inventory Analytics**](https://github.com/okadabrannon/Sales-Inventory-Analytics-Dashboard): SQL Server and Power BI
+- [**Superstore Executive Dashboard**](https://github.com/okadabrannon/superstore-executive-analytics-dashboard): Power BI and DAX
+- [**Retail Sales Analytics**](https://github.com/okadabrannon/retail-sales-analytics): Python, SQL and Power BI
 
-Development & Collaboration
+## How I work
 
-Git GitHub Jupyter Notebook
+1. **Start with the decision.** Know who will act on the answer before choosing a method.
+2. **Show the evidence.** Every finding should trace back to the records behind it.
+3. **Test against a baseline.** A model has to beat the simple approach to earn its place.
+4. **Write for the person who has to fix it.** Plain language, ranked by impact.
 
-🚀 Featured Portfolio Projects
+## Background
 
-My portfolio is being developed around projects that demonstrate the complete analytics lifecycle—from identifying a business problem to communicating actionable recommendations.
+| Where | Role | When |
+| --- | --- | --- |
+| **Blue Peak Intelligence** | Owner and Data Analytics Consultant | 2023 to present |
+| **Flowers Baking Company** | Production Technician | 2020 to 2023 |
+| **Subaru of America** | Audit Analyst and Operational Support | 2014 to 2018 |
+| **Luxottica** | Inventory Control Audit Analyst | 2010 to 2014 |
 
-📊 Business Analytics & SQL
+**Education:** M.S. Data Science, University of Phoenix (expected 2027). B.S. Business Management, University of Phoenix (2013).
 
-Coming Soon
+## Toolkit
 
-A business-focused analytics project using SQL to clean, query, aggregate, and analyze organizational data before translating the findings into management recommendations.
+- **Analysis:** Python, SQL, pandas, scikit-learn, DuckDB, Excel
+- **Reporting:** Power BI, DAX, interactive HTML reports
+- **Operations systems:** SAP, Oracle, RedPrairie
+- **Methods:** inventory audit, reconciliation, root-cause analysis, forecasting, Lean Six Sigma
 
-Technologies: SQL Excel Power BI
+---
 
-🐍 Python Exploratory Data Analysis
-
-Coming Soon
-
-An end-to-end exploratory data analysis project demonstrating data cleaning, transformation, statistical analysis, visualization, and business interpretation.
-
-Technologies: Python Pandas NumPy Matplotlib Jupyter
-
-📈 Executive Power BI Dashboard
-
-Coming Soon
-
-An interactive executive dashboard designed to transform operational data into KPIs, trends, performance indicators, and decision-support insights.
-
-Technologies: Power BI Excel Data Visualization
-
-🤖 Machine Learning & Predictive Analytics
-
-Coming Soon
-
-A predictive modeling project comparing machine-learning approaches and translating model results into actionable business recommendations.
-
-Technologies: Python Scikit-learn Pandas Machine Learning
-
-🧠 AI & Business Intelligence
-
-Coming Soon
-
-A project exploring how artificial intelligence and advanced analytics can improve organizational decision-making, efficiency, and business performance.
-
-Technologies: Python AI Data Analytics Business Intelligence
-
-🎯 Current Focus
-
-I am currently strengthening my expertise in:
-
-Advanced Python for data science
-SQL and database management
-Statistical analysis
-Machine learning
-Predictive modeling
-Power BI dashboard development
-Artificial intelligence
-Data governance
-Business intelligence
-Git and GitHub
-Translating analytical findings into executive-level recommendations
-📌 Portfolio Philosophy
-
-Data has value when it leads to better decisions.
-
-My goal is to build projects that go beyond code and visualizations. Each major portfolio project will focus on four questions:
-
-What is the business problem?
-
-What does the data tell us?
-
-What action should decision-makers take?
-
-What measurable value could that action create?
-
-📚 Education
-Master of Science — Data Science
-
-In Progress
-
-Graduate studies focused on data analytics, statistics, database management, business intelligence, machine learning, and data-driven decision-making.
-
-📫 Connect With Me
-
-I'm interested in connecting with professionals working in:
-
-Data Science • Data Analytics • Business Intelligence • Artificial Intelligence • Technology • Analytics Leadership
-
-**LinkedIn:** Coming Soon
-
-**Portfolio:** Coming Soon
-
-
-
-
-🤝 Let's Build With Data
-
-I am continually adding new projects as I expand my technical expertise and solve increasingly complex business problems.
-
-Follow my GitHub to watch the portfolio develop.
-
-⭐ Data Science | Analytics | AI | Business Intelligence
-
-Turning data into insight. Turning insight into action.
+Hiring for inventory control, operations or data analysis, or need a reconciliation or payables audit? [Email me](mailto:okadabrannon@gmail.com).
