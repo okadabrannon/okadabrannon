@@ -2,7 +2,7 @@
 
 **Operations and data analyst. I find where inventory, cash and quality go wrong, and build the tools that explain why.**
 
-I spent more than eight years in audit and inventory control at Subaru of America and Luxottica, tracing discrepancies back to their cause. Today I run Blue Peak Intelligence, where I turn that audit discipline into working software. I hold a Lean Six Sigma Green Belt and am completing an M.S. in Data Science.
+I spent more than eight years in audit and inventory control at Subaru of America and Luxottica, tracing discrepancies back to their cause. Today I run Blue Peak Intelligence, where I turn that audit discipline into working software. I'm trained in Lean and am completing an M.S. in Data Science.
 
 [LinkedIn](https://www.linkedin.com/in/brannonokada) · [Email](mailto:okadabrannon@gmail.com) · Greater Atlanta, GA
 
@@ -58,7 +58,7 @@ The first six projects each have a live report you can open in the browser.
 - **Analysis:** Python, SQL, pandas, scikit-learn, DuckDB, Excel
 - **Reporting:** Power BI, DAX, interactive HTML reports
 - **Operations systems:** SAP, Oracle, RedPrairie
-- **Methods:** inventory audit, reconciliation, root-cause analysis, forecasting, Lean Six Sigma
+- **Methods:** inventory audit, reconciliation, root-cause analysis, forecasting, Lean
 
 ---
 
